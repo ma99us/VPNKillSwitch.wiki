@@ -8,4 +8,8 @@ It's a small tool to ensure that some application run only while VPN is connecte
 
 Written in Java.
 
-Runs on Window$ and Linux
+Runs on Window$ and Linux.
+
+Free and opensource.
+
+'nuff said.
