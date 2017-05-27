@@ -1,4 +1,4 @@
-Welcome to the VPNKillSwitch wiki!
+Welcome to the VPN Kill Switch app wiki!
 
 It's a small tool to ensure that some application run only while VPN is connected.
 
@@ -6,3 +6,6 @@ It's a small tool to ensure that some application run only while VPN is connecte
 2.     Select one or more running applications to kill, once VPN connection drops.
 3.     Enjoy.
 
+Written in Java.
+
+Runs on Window$ and Linux
